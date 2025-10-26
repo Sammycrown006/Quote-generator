@@ -1,0 +1,69 @@
+.quote-generator {
+    width: 60vw;
+    border: 1px dotted rgb(228, 123, 30);
+    margin: auto;
+    padding: 1rem;
+    text-align: center;
+    background: linear-gradient(60deg, 
+                              rgb(228, 123, 30, 0.1),
+                              rgba(0, 0, 0, 0.2),
+                              rgb(228, 123, 30, 0.1));
+    color: rgb(255, 255, 255, 0.8);
+    border-radius: 20px;
+    transition: all 0.5s;
+    box-shadow: 6px 6px 9px rgba(228, 123, 30, 0.2);
+}
+.quote-generator h1 {
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 1.5rem;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2.5rem;
+}
+.quote-generator:hover {
+    scale: 1.05;
+    background: rgb(228, 123, 30, 0.2);
+}
+.quote-div {
+    margin: 1rem;
+    display: grid;
+    row-gap: 0.5rem;
+}
+.quote-div h2 {
+    font-size: 2.5rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+.quote-div p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgba(255, 255, 255, 0.7);
+}
+.quote-div button {
+    width: 30%;
+    margin-left: 70%;
+    padding: 0.5rem 0px;
+    background: rgb(228, 123, 30);
+    font-size: 1rem;
+    border: 0px;
+    color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    transition: all 0.5s;
+}
+button:hover {
+    background: rgb(253, 147, 55);
+    color: white;
+}
+@media only screen and (max-width: 600px) {
+    body {
+        background: url(./assets/0-c-d.jpg);
+    }
+    .quote-generator {
+        width: 80vw;
+    }
+    .quote-generator button {
+        width: 40%;
+        margin-left: 60%;
+        padding: 0.5rem;
+        font-size: 0.8rem;
+    }
+    
+}
